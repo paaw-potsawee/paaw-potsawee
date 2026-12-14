@@ -10,7 +10,7 @@
 
 ### Connect with me:
 
-[![LinkedIn](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)](https://www.linkedin.com/in/potsawee-poonsub-0a89b9393/)
+<a href="https://www.linkedin.com/in/potsawee-poonsub-0a89b9393/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="28" height="28"></a>
 
 ### Languages and Tools:
 
