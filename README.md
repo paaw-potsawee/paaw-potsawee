@@ -2,7 +2,7 @@
   <b>Potsawee</b>
 </h1>
 
-###### 📖 Computer Engineering, King Mongkut's Institute of Technology Ladkrabang 📖
+<p align="center"> 📖 Computer Engineering, King Mongkut's Institute of Technology Ladkrabang 📖</p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=paaw-potsawee&label=Profile%20views&color=0e75b6&style=flat)
 
