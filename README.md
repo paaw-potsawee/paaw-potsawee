@@ -1,11 +1,12 @@
-# 🌍 Hello 🌍
+<h1 align="center">
+  <b>Potsawee</b>
+</h1>
 
 ###### 📖 Computer Engineering, King Mongkut's Institute of Technology Ladkrabang 📖
 
 ![Profile views](https://komarev.com/ghpvc/?username=paaw-potsawee&label=Profile%20views&color=0e75b6&style=flat)
 
 - 🔭 I'm currently working on **backend & full-stack projects with Go and TypeScript.**
-- 🎮 Side hobby: I built a Discord bot to run my own Minecraft server.
 - 📫 How to reach me **[potsaweee.p@gmail.com](mailto:potsaweee.p@gmail.com)**
 
 ### Connect with me:
